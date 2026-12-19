@@ -1,0 +1,169 @@
+[
+  {
+    "path": "System/UnrealShare.u",
+    "before": "c790d95b6b97bdf3253c9751ba6c659d2a04d7c91b4f94dd8f563b2aa7859fec",
+    "after": "5f640ae1eb73f14ddf6c491854de58fd2586b482ef6319890161d319a8d586d9",
+    "edits": [
+      [
+        603767,
+        244
+      ],
+      [
+        603768,
+        1
+      ],
+      [
+        1070039,
+        244
+      ],
+      [
+        1070040,
+        1
+      ],
+      [
+        4963350,
+        244
+      ],
+      [
+        4963351,
+        1
+      ],
+      [
+        7955058,
+        244
+      ],
+      [
+        7955059,
+        1
+      ],
+      [
+        13974038,
+        244
+      ],
+      [
+        13974039,
+        1
+      ],
+      [
+        14671099,
+        0
+      ],
+      [
+        14677805,
+        0
+      ],
+      [
+        39316090,
+        119
+      ],
+      [
+        39316092,
+        91
+      ],
+      [
+        39316093,
+        234
+      ],
+      [
+        39316094,
+        195
+      ],
+      [
+        39316095,
+        37
+      ]
+    ],
+    "append": "ygEAV7UBAFRQ//////////8AAAAAAgAAAACAAAD/////////////AAAAADIAAAAAAAAAAAAAAAAAAAAAAAAAAlKlAQEAAAADHp0sygEBAAAAOfHANAMMDQ6FD2kGIgEAAABjBoEBCnMCVQNTtQFnByL0AQAAT0g=",
+    "later": [
+      "1d1fbb626a2b79ac7cf0bb0d0157ed15559365edc3cf433374e07006163db671"
+    ]
+  },
+  {
+    "path": "System/UnrealI.u",
+    "before": "9c05902d42efa909df27546a1eedebabe8c1b36a18275d72b20b0145f25afa3d",
+    "after": "0518365b30d6c77990821c26129d4836767f27bbbf851c97a7c8351644358e1e",
+    "edits": [
+      [
+        70745,
+        244
+      ],
+      [
+        70746,
+        1
+      ],
+      [
+        72693,
+        244
+      ],
+      [
+        72694,
+        1
+      ],
+      [
+        4083174,
+        244
+      ],
+      [
+        4083175,
+        1
+      ],
+      [
+        4085037,
+        244
+      ],
+      [
+        4085038,
+        1
+      ],
+      [
+        20029022,
+        113
+      ],
+      [
+        20029024,
+        112
+      ],
+      [
+        20029025,
+        208
+      ],
+      [
+        20029026,
+        141
+      ],
+      [
+        20029027,
+        19
+      ]
+    ],
+    "append": "sQBQNwB0Jf//////////AAAAAAIAAAAAgAAA/////////////wAAAAAyAAAAAAAAAAAAAAAAAAAAAAAAAAJrNAEAAAAM0OynsQEAAAA58cA0AwQFBoUHbwMiAQAAAHYFgQEFXAIVRjh8BSL0AQAAayQ="
+  },
+  {
+    "path": "System/UPak.u",
+    "before": "fe1b67dc5d86db37cf706c095c7fcecee7b83734a14b9207ba7c1c0ee0123cf0",
+    "after": "e82477a85a50f08c8754d380c459aa7380dcfb46521c57564dc32ccea140a786",
+    "edits": [
+      [
+        248907,
+        244
+      ],
+      [
+        248908,
+        1
+      ],
+      [
+        249155,
+        244
+      ],
+      [
+        249156,
+        1
+      ],
+      [
+        342908,
+        244
+      ]
+    ],
+    "append": ""
+  }
+]
